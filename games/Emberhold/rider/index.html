@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Sundrift • Dune runner</title>
+    <link rel="stylesheet" href="dist/style.css" />
+  </head>
+  <body>
+    <main aria-label="Sundrift">
+      <canvas
+        id="scene"
+        width="960"
+        height="540"
+        aria-label="A sandboarder races the storm across five desert sectors"
+      ></canvas>
+      <section id="home">
+        <h1>Sundrift</h1>
+        <div id="startRow">
+          <button id="play" class="primary">Ride out <span>▶</span></button>
+          <button id="daily">Daily run</button>
+          <button id="guide">How to ride</button>
+        </div>
+        <div id="record"></div>
+      </section>
+      <div id="hud" hidden>
+        <div id="score"></div>
+        <div id="route">
+          <div id="sector"></div>
+          <div id="track"><i id="distance"></i></div>
+        </div>
+        <div id="power"></div>
+        <div id="toast"></div>
+        <div id="gap"></div>
+        <div id="hint"></div>
+        <button id="burst">↑ Boost</button>
+      </div>
+      <nav>
+        <button id="sound" aria-label="Mute sound"></button>
+        <button id="pause" hidden aria-label="Pause">Ⅱ</button>
+      </nav>
+      <section id="veil" hidden>
+        <div id="panel" role="dialog" aria-modal="true" aria-labelledby="heading">
+          <small id="eyebrow"></small>
+          <h2 id="heading"></h2>
+          <div id="details"></div>
+          <div id="choices"></div>
+        </div>
+      </section>
+    </main>
+    <script src="dist/engine.js"></script>
+    <script src="dist/controls.js"></script>
+    <script src="dist/sky.js"></script>
+    <script src="dist/world.js"></script>
+    <script src="dist/music.js"></script>
+    <script src="dist/main.js"></script>
+  </body>
+</html>

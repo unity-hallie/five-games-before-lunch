@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Emberhold · The Twelve Nights</title>
+    <link rel="stylesheet" href="dist/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand"><canvas id="seal" width="32" height="32"></canvas>Emberhold</div>
+        <div id="resources"></div>
+        <button id="sound" title="Toggle audio"></button>
+        <button id="help" title="Field guide">?</button>
+      </header>
+      <div id="middle">
+        <div id="board">
+          <canvas
+            id="map"
+            width="432"
+            height="304"
+            aria-label="Town map. Choose a blueprint then place it in the meadow."
+          ></canvas>
+          <div id="notice" role="status"></div>
+        </div>
+        <aside>
+          <div id="season"></div>
+          <div id="intel"></div>
+          <div id="journal"></div>
+          <div id="timing">
+            <button id="auto" title="Let the steward build, draft and defend automatically">
+              Steward
+            </button>
+            <button id="speed">1×</button>
+            <button id="pause" aria-label="Pause battle">Ⅱ</button>
+          </div>
+          <button id="go" class="gold">Start night</button>
+        </aside>
+      </div>
+      <div id="tray">
+        <div class="label">
+          <span id="handLabel">Blueprints</span><span id="tip"></span>
+          <button id="supply">Supply run</button><button id="deck">Deck</button
+          ><button id="redraw">Redraw · 3g</button>
+        </div>
+        <div id="hand"></div>
+      </div>
+      <footer>
+        <span id="saved">Local autosave</span
+        ><span>1–6 select &nbsp; · &nbsp; Esc cancel &nbsp; · &nbsp; Space start / pause</span
+        ><button id="reset">New settlement</button>
+      </footer>
+      <div id="modal" hidden>
+        <article role="dialog" aria-modal="true" aria-labelledby="heading">
+          <small id="kicker"></small>
+          <h1 id="heading"></h1>
+          <div id="copy"></div>
+          <div id="actions"></div>
+        </article>
+      </div>
+      <section id="expedition" hidden>
+        <div><span id="cargo"></span><button id="return">Return to town</button></div>
+        <iframe id="ride" title="Sundrift supply run"></iframe>
+      </section>
+    </main>
+    <script src="dist/engine.js"></script>
+    <script src="dist/catalog.js"></script>
+    <script src="dist/town.js"></script>
+    <script src="dist/art.js"></script>
+    <script src="dist/land.js"></script>
+    <script src="dist/animation.js"></script>
+    <script src="dist/music.js"></script>
+    <script src="dist/interface.js"></script>
+    <script src="dist/council.js"></script>
+    <script src="dist/supply.js"></script>
+    <script src="dist/main.js"></script>
+  </body>
+</html>
